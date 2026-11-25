@@ -2,4 +2,6 @@ node_modules
 allure-report
 allure-results
 Javascript
-test-resultspwd
+test-results
+playwright-report
+
