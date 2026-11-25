@@ -1,0 +1,20 @@
+{
+  "name": "playwirght_automation",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+      "allure:generate": "/Users/tnluser/Downloads/allure-2.46.2/bin/allure generate ./allure-results -o ./allure-report --clean",
+      "allure:open": "/Users/tnluser/Downloads/allure-2.46.2/bin/allure open ./allure-report"
+    
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "allure-playwright": "^3.14.0"
+  }
+  
+}
