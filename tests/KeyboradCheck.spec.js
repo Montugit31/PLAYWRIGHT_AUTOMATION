@@ -19,7 +19,7 @@ test("Keyboard events check",async({page})=>{
     await page.keyboard.press("Delete"); // deleting the selected word tutorials
 })
 
-test.only("Using cut copy paste keyboard events",async({page})=>{
+test("Using cut copy paste keyboard events",async({page})=>{
     await page.goto("https://www.google.com/")
       await page.locator("#ti6dpd").fill("How to make kathal curry",{delay:200});
     await page.keyboard.press("Enter"); //searching content 

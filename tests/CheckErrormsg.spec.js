@@ -12,7 +12,7 @@ await expect(page.locator("//p[@class='oxd-text oxd-text--p oxd-alert-content-te
 await page.waitForTimeout(2000);
 })
 
-test.only("check eror msg with wrong password",async({page})=>{
+test("check eror msg with wrong password",async({page})=>{
     await page.goto("https://opensource-demo.orangehrmlive.com/web/index.php/auth/login");
     await page.locator("input[placeholder='Username']").fill("Admin",{delay:200}); // fill username
     await page.locator("input[placeholder='Password']").fill("admin1234",{delay:200}); // fill password

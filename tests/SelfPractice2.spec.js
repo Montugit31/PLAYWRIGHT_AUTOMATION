@@ -16,7 +16,7 @@ test("Form filling practice",async({page})=>{
     await page.waitForTimeout(2000);
     // couldnt complete the flow as captcha is not allowing to click on create account button
 })
-test.only("Facebook Login",async({page})=>{
+test("Facebook Login",async({page})=>{
     await page.goto("https://www.facebook.com/");
     await page.getByText("Create new account").click();
     await expect(page).toHaveURL(/login/); // checking login page

@@ -7,7 +7,7 @@ test("Mouse hover check",async({page})=>{
     var text = await page.locator("//h1[normalize-space()='MBA - Master of Business Administration']").textContent();
     expect(text.includes("MBA - Master of Business Administration")).toBeTruthy();
 })
-test.only("Mouse hover check 2",async({page})=>{
+test("Mouse hover check 2",async({page})=>{
     await page.goto("https://www.tricentis.com/software-testing-tool-trial-demo?utm_source=selectorshub&utm_medium=affiliate&pap_aid=selectorshub")
     await page.locator("//div[@class='HeaderMegaMenu_title__dIdQ7']//p[contains(text(),'Services & Support')]").hover();
     await page.waitForTimeout(2000);

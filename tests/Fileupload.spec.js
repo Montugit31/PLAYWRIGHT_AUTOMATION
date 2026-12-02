@@ -18,7 +18,7 @@ test("Click submit without uploading the file",async({page})=>{
     // console.log("Home page heading text is "+ uploadText);// for debugging 
     await expect(page.getByRole("heading",{name:"File Uploader",exact:true})).toHaveText("File Uploader",{exact:true});
 })
-test.only("Multiple file upload test",async({page})=>{
+test("Multiple file upload test",async({page})=>{
     await page.goto("https://playwrightlab.github.io/");
     await page.locator("#uploadBrowseLabel").setInputFiles(["/Users/tnluser/Downloads/minecraft letter to parents 2018 (1).pdf",
     "/Users/tnluser/Downloads/pele-and-father_003.jpg","/Users/tnluser/Downloads/sss.jpg"])

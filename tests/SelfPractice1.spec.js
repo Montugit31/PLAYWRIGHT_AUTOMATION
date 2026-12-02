@@ -15,7 +15,7 @@ test("Practice concepts",async({page})=>{
     await page.waitForTimeout(2000); // its working but google sending to captcha
 })
 
-test.only("Opening playwright official website",async({page})=>{
+test("Opening playwright official website",async({page})=>{
     await page.goto("https://playwright.dev/") // opening playwright official website
     await page.waitForTimeout(3000); // waiting for 3 seconds
     // capturing text 
